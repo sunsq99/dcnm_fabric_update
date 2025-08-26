@@ -1,0 +1,7 @@
+all:
+  children:
+    leaf_BG:
+      hosts:
+        S2BL1:
+        S1BL1:
+        S1BL2:

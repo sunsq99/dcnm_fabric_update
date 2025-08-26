@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Prefix-List Audit",
+      "type": "python",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+        "--mgmt-ip", "192.168.0.46",
+        "--plist-file", "/home/john/dcnm_ansible/roles/nxos_prefixlist_audit/files/pl-pod-xxx-out",
+        "--plist-name", "pl-pod-xxx-out",
+        "--output-dir", "/home/john/dcnm_ansible/output"
+      ]
+    },
+    {
+      "name": "Python: Current File",
+      "type": "python",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    },
+    {
+      "name": "Debug Ansible Playbook",
+      "type": "ansible",
+      "request": "launch",
+      "playbook": "${file}",
+      "console": "integratedTerminal",
+      "args": []
+    }
+  ]
+}

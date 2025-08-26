@@ -1,0 +1,5 @@
+all:
+  children:
+    edge:
+      hosts:
+        S2-Cloud:

@@ -1,0 +1,12 @@
+all:
+  children:
+    leaf_all:
+      hosts:
+        S1BL1:
+        S1BL2:
+        S1CL1:
+        S1CL2:
+        S1FL1:
+        S2BL1:
+        S2FL1:
+        S2CL1:

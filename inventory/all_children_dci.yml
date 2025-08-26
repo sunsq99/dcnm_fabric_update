@@ -1,0 +1,6 @@
+all:
+  children:
+    dci:
+      hosts:
+        DR1:
+        DR2:

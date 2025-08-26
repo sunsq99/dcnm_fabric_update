@@ -1,0 +1,9 @@
+{
+  "python.testing.pytestArgs": ["tests"],
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestEnabled": true,
+  "ansible.python.interpreterPath": "/home/john/.pyenv/versions/3.10.13/envs/dcnm_ansible/bin/python",
+  "ansible.ansible.path": "/home/john/.pyenv/versions/3.10.13/envs/dcnm_ansible/bin/ansible",
+  "ansible.ansibleLint.enabled": true,
+  "ansible.ansibleLint.path": "/home/john/.pyenv/shims/ansible-lint"
+}

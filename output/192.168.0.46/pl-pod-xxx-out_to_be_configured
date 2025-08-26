@@ -1,0 +1,11 @@
+ip prefix-list pl-pod-xxx-out seq 5 10.162.0.0/17
+ip prefix-list pl-pod-xxx-out seq 10 10.228.0.0/19
+ip prefix-list pl-pod-xxx-out seq 15 10.236.0.0/17
+ip prefix-list pl-pod-xxx-out seq 20 10.39.128.0/18
+ip prefix-list pl-pod-xxx-out seq 25 10.39.192.0/18
+ip prefix-list pl-pod-xxx-out seq 30 10.43.176.0/21   le 24
+ip prefix-list pl-pod-xxx-out seq 35 10.43.184.0/21 le     24
+ip prefix-list pl-pod-xxx-out seq 40 10.46.0.0/17
+ip prefix-list pl-pod-xxx-out seq 45 10.47.128.0/17
+ip prefix-list pl-pod-xxx-out seq 50 10.54.0.0/15
+ip prefix-list pl-pod-xxx-out seq 55 10.63.16.0/20

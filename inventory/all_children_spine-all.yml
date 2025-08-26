@@ -1,0 +1,8 @@
+all:
+  children:
+    spine_all:
+      hosts:
+        S1SP1:
+        S1SP2:
+        S2SP1:
+        S2SP2:

@@ -1,0 +1,14 @@
+---
+# tasks file for fabric
+- name: Update dc1 fabric MULTICAST_GROUP_SUBNET
+  cisco.dcnm.dcnm_fabric:
+    state: merged
+    config:
+    -   FABRIC_NAME: dc1
+        FABRIC_TYPE: VXLAN_EVPN
+        BGP_AS: 65001
+        MULTICAST_GROUP_SUBNET: 239.1.0.0/23
+        DEPLOY: true
+  register: result
+- debug:
+    var: result
