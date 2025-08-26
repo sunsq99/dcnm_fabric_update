@@ -1,5 +1,5 @@
 - name: Configuration or Update fabric via NDFC
   hosts: ndfc1
-  gather_facts: no
+  gather_facts: false
   roles:
     - role: site1_pim_bidir            # update site1 fabric BiDir multicast group subnet
